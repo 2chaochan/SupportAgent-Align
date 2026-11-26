@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "validation_cases": 50,
+  "sop_coverage": 30,
+  "model_responses": 100,
+  "control_responses": 12,
+  "absolute_judgments_per_version": 112,
+  "paired_judgments": 100,
+  "score_formulas_recomputed": true,
+  "source_validation_rows_verified": true,
+  "both_order_mapping_verified": true,
+  "test_inputs_used": false,
+  "limits": "Structural/arithmetic/provenance checks, not proof of semantic judge correctness."
+}

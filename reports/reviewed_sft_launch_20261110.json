@@ -1,0 +1,51 @@
+{
+  "audited_at": "2026-11-10T17:29:27+08:00",
+  "user_review_marked_approved": true,
+  "approved_records": 6000,
+  "split_counts": {
+    "train": 4800,
+    "validation": 600,
+    "test": 600
+  },
+  "disjoint_group_validation": "data/processed/sft_reviewed_v1/validation_report.json",
+  "model_download_verified": true,
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "weights_bytes": 6171926992,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "training_process_verified_live": true,
+  "training_pid": 7476,
+  "training_started_verified": true,
+  "optimizer_steps_observed": 65,
+  "planned_steps": 600,
+  "training_finished": false,
+  "latest_metrics": {
+    "loss": 2.4679180145263673,
+    "grad_norm": 0.2001953125,
+    "learning_rate": 9.912466033998757e-05,
+    "entropy": 2.885454350709915,
+    "num_tokens": 142967.0,
+    "mean_token_accuracy": 0.4300918109714985,
+    "epoch": 0.21666666666666667
+  },
+  "peak_pytorch_allocated_mib": 5761.3,
+  "test_loaded_for_training": false,
+  "first_checkpoint_verified": "H:\\Files\\电商客服偏好对齐\\my_agent\\outputs\\qwen25_3b_sft_v1\\checkpoint-50",
+  "first_validation_metrics": {
+    "epoch": 0.16666666666666666,
+    "eval_entropy": 2.8803460383415223,
+    "eval_loss": 2.5577523708343506,
+    "eval_mean_token_accuracy": 0.42314190372824667,
+    "eval_num_tokens": 109935.0,
+    "eval_runtime": 93.2712,
+    "eval_samples_per_second": 6.433,
+    "eval_steps_per_second": 6.433,
+    "step": 50
+  },
+  "run_status": "H:\\Files\\电商客服偏好对齐\\my_agent\\outputs\\qwen25_3b_sft_v1\\run_status.json",
+  "requirements_satisfied": [
+    "mark user-reviewed metadata",
+    "create train/validation/test splits",
+    "download smaller Qwen model",
+    "verify actual GPU training has started"
+  ]
+}

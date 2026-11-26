@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12243a">
+  <title>电商客服工作台</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <aside class="rail" aria-label="工作台导航">
+    <div class="brand" data-icon="headset" title="电商客服"></div>
+    <nav>
+      <button class="nav-button active" id="chat-nav" aria-current="page" data-icon="chat" aria-label="客服问答" title="客服问答"></button>
+      <button class="nav-button" id="eval-nav" data-icon="chart" aria-label="自动评测" title="自动评测"></button>
+    </nav>
+    <div class="rail-footer"><span title="客服工作台">客</span></div>
+  </aside>
+  <div class="shell">
+    <header class="topbar">
+      <div class="breadcrumb"><span>电商客服</span><span class="crumb-divider">/</span><strong id="crumb">客服问答</strong></div>
+      <div class="local"><span></span>本地推理</div>
+    </header>
+    <main>
+      <section id="chat-view" class="view">
+        <div class="page-heading">
+          <div><h1>客服问答</h1><p>处理物流、售后和商品咨询，支持跨轮补充与追问。</p></div>
+          <button id="new-chat" class="primary" type="button"><span data-icon="plus"></span>新建会话</button>
+        </div>
+        <div class="workspace">
+          <aside class="panel history">
+            <div class="panel-heading"><span data-icon="history"></span><h2>会话记录</h2></div>
+            <div id="sessions" class="session-list" aria-label="会话记录"></div>
+          </aside>
+          <section class="panel chat" aria-label="客服对话">
+            <header class="chat-header">
+              <div class="assistant-icon" data-icon="headset"></div>
+              <div class="assistant-info"><h2 id="session-title">新会话</h2><p>Qwen2.5-3B-Instruct</p></div>
+              <label class="model-picker"><span class="sr-only">会话模型</span><select id="variant">
+                <option value="dpo">DPO</option>
+                <option value="sft">SFT</option>
+              </select></label>
+            </header>
+            <div id="thread" class="thread">
+              <div id="welcome" class="welcome">
+                <div class="welcome-icon" data-icon="headset"></div>
+                <h2>您好，有什么可以帮您？</h2>
+                <p>可以直接描述您遇到的问题，或从下面选一个开始。</p>
+                <div class="examples">
+                  <button type="button" class="example" data-query="快递显示签收了，但是我没有收到，怎么办？"><span class="example-icon amber" data-icon="box"></span><span><strong>快递显示签收但没收到</strong><small>物流异常</small></span><span class="arrow" data-icon="arrow"></span></button>
+                  <button type="button" class="example" data-query="收到的商品尺码不合适，我想换货，需要怎么做？"><span class="example-icon blue" data-icon="swap"></span><span><strong>尺码不合适，想换货</strong><small>退换货流程</small></span><span class="arrow" data-icon="arrow"></span></button>
+                  <button type="button" class="example" data-query="退款显示成功，但是钱还没到账，我应该去哪里看？"><span class="example-icon green" data-icon="wallet"></span><span><strong>退款成功但还没到账</strong><small>退款咨询</small></span><span class="arrow" data-icon="arrow"></span></button>
+                  <button type="button" class="example" data-query="买衣服之前要在哪里看尺码表和面料说明？"><span class="example-icon purple" data-icon="tag"></span><span><strong>查看尺码与面料说明</strong><small>商品咨询</small></span><span class="arrow" data-icon="arrow"></span></button>
+                </div>
+              </div>
+              <div id="messages" class="messages" role="log" aria-label="对话消息"></div>
+            </div>
+            <form id="composer" class="composer">
+              <p id="send-error" class="error" role="alert" hidden></p>
+              <div class="input-frame">
+                <label class="sr-only" for="message">输入客服问题</label>
+                <textarea id="message" rows="2" maxlength="1000" placeholder="输入您的问题…" required></textarea>
+                <button type="submit" id="send" class="primary" aria-label="发送消息"><span data-icon="send"></span>发送</button>
+              </div>
+              <div class="composer-note">仅提供咨询，请勿输入订单号、地址或支付信息。<span>Enter 发送</span></div>
+            </form>
+          </section>
+          <aside class="context">
+            <section class="panel">
+              <div class="panel-heading"><span data-icon="activity"></span><h2>会话状态</h2></div>
+              <dl class="details">
+                <div><dt>当前意图</dt><dd id="intent" class="intent">待识别</dd></div>
+                <div><dt>回复方式</dt><dd id="mode">—</dd></div>
+                <div><dt>对话轮次</dt><dd id="rounds">0</dd></div>
+              </dl>
+              <div id="pending-box" class="pending" hidden><strong>待补充</strong><p id="pending"></p></div>
+            </section>
+            <section class="panel scope">
+              <div class="panel-heading"><span data-icon="shield"></span><h2>服务范围</h2></div>
+              <p>提供常见问题解答和自助办理指引。实际订单、物流和退款进度请在原购买平台查看。</p>
+            </section>
+          </aside>
+        </div>
+      </section>
+      <section id="eval-view" class="view" hidden>
+        <div class="page-heading">
+          <div><h1>自动评测</h1><p>使用同一组多轮对话比较 SFT 和 DPO。</p></div>
+          <button id="reload-eval" class="secondary" type="button"><span data-icon="refresh"></span>刷新结果</button>
+        </div>
+        <section class="panel evaluation">
+          <div class="panel-heading"><span data-icon="chart"></span><h2>多轮回归</h2></div>
+          <div id="eval-results" aria-live="polite"></div>
+          <details class="command"><summary>运行离线评测</summary><code>python -m support_agent.evaluate</code><p>在项目目录的模型环境中运行。完成后刷新此页查看结果。</p></details>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

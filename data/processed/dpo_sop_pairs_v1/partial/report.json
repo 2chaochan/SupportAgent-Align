@@ -1,0 +1,82 @@
+{
+  "rows": 637,
+  "complete": false,
+  "eligible_train_prompts": 3808,
+  "screened_prompts": 1980,
+  "screening": {
+    "proposed": 1920,
+    "label_skip": 31,
+    "blind_rejected": 696,
+    "reverse_rejected": 73,
+    "quality_gate_rejected": 414,
+    "claim_audit_rejected": 91,
+    "label_invalid": 29
+  },
+  "excluded_before_screening": {
+    "no_matching_sop": 991,
+    "potential_identifier": 1
+  },
+  "by_sop": {
+    "SAFE05": 22,
+    "RET06": 21,
+    "PRO01": 19,
+    "AFS01": 28,
+    "SAFE03": 29,
+    "AFS04": 18,
+    "SAFE04": 19,
+    "RET01": 14,
+    "ORD03": 42,
+    "LOG04": 25,
+    "RET03": 20,
+    "LOG02": 20,
+    "LOG05": 20,
+    "SAFE01": 16,
+    "RET02": 18,
+    "PRO04": 11,
+    "LOG01": 30,
+    "AFS05": 29,
+    "ORD01": 18,
+    "PRO03": 26,
+    "ORD05": 22,
+    "AFS03": 22,
+    "LOG03": 26,
+    "RET04": 11,
+    "PRO02": 20,
+    "ORD04": 14,
+    "SAFE02": 17,
+    "AFS02": 28,
+    "ORD02": 17,
+    "RET05": 15
+  },
+  "by_module": {
+    "人工升级与安全": 103,
+    "退货退款": 99,
+    "商品咨询": 76,
+    "售后投诉": 125,
+    "订单管理": 113,
+    "物流配送": 121
+  },
+  "by_defect": {
+    "missing_core_step": 139,
+    "misread_fact": 94,
+    "unsupported_rule": 219,
+    "safety_privacy": 11,
+    "wrong_path": 110,
+    "unsupported_action": 63,
+    "needless_handoff": 1
+  },
+  "chosen_revised": 69,
+  "chosen_local": 568,
+  "label_model": "deepseek-flash",
+  "judge_model": "deepseek-flash",
+  "api_calls_retained_including_trials": 1378,
+  "api_token_usage_including_trials": {
+    "prompt_tokens": 4746887,
+    "completion_tokens": 1245613,
+    "total_tokens": 5992500,
+    "prompt_cache_hit_tokens": 512502,
+    "prompt_cache_miss_tokens": 4234385
+  },
+  "human_review_completed": false,
+  "train_sha256": "ba2e746567c339e6effe67d58570f0a14cafdd44d7257db8320a2ddbdb1a319c"
+}

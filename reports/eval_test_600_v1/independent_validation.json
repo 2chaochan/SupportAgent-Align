@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "source_cases": 600,
+  "responses": 1200,
+  "scores": 1200,
+  "pair_judgments": 1200,
+  "source_alignment": true,
+  "arithmetic_checked": true,
+  "critical_quotes_checked": true,
+  "semantic_gold_verified": false
+}

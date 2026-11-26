@@ -1,0 +1,10 @@
+{
+  "phase": "completed",
+  "models": 2,
+  "responses": 100,
+  "test_split_read": false,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "batch_size": 4,
+  "quantization": "same 4bit NF4 for both models"
+}

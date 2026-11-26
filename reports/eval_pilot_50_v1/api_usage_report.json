@@ -1,0 +1,11 @@
+{
+  "recorded_calls": 170,
+  "recorded_usage": {
+    "prompt_tokens": 234855,
+    "completion_tokens": 52645,
+    "total_tokens": 287500,
+    "prompt_cache_hit_tokens": 108160,
+    "prompt_cache_miss_tokens": 126695
+  },
+  "includes_local_inference": false
+}

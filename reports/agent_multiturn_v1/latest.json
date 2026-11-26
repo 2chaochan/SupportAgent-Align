@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-11-12T12:40:35.908455+00:00",
+  "cases_sha256": "e5f5039a43735d32e6e683cd308b4cc32fc7800bf16835e894eefb84f7c5ba9d",
+  "scoring": "offline_assertions_v2",
+  "models": {
+    "sft": {
+      "cases": 8,
+      "turns": 16,
+      "intent_macro_f1": 0.7285714285714285,
+      "state_accuracy": 0.75,
+      "mode_checked_turns": 2,
+      "answer_check_pass_rate": 0.8125,
+      "critical_hit_rate": 0.0,
+      "blocked_reply_count": 0
+    },
+    "dpo": {
+      "cases": 8,
+      "turns": 16,
+      "intent_macro_f1": 0.7285714285714285,
+      "state_accuracy": 0.75,
+      "mode_checked_turns": 2,
+      "answer_check_pass_rate": 0.875,
+      "critical_hit_rate": 0.0,
+      "blocked_reply_count": 3
+    }
+  }
+}

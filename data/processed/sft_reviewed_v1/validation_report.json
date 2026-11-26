@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "records": 6000,
+  "counts": {
+    "train": 4800,
+    "validation": 600,
+    "test": 600
+  },
+  "user_approval_verified": true,
+  "training_text_unchanged": true,
+  "sample_overlap": 0,
+  "group_overlap": 0,
+  "all_recorded_similarity_edges_kept_together": true
+}

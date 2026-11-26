@@ -1,0 +1,47 @@
+{
+  "records": 6000,
+  "counts": {
+    "train": 4800,
+    "validation": 600,
+    "test": 600
+  },
+  "target_ratios": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "seed": 42,
+  "human_review_completed": true,
+  "approval": {
+    "status": "human_approved",
+    "human_review_completed": true,
+    "reviewer": "user",
+    "basis": "User explicitly confirmed that review is complete and the dataset has no issues.",
+    "approved_at": "2026-11-10T17:14:24+08:00",
+    "approved_records": 6000,
+    "approved_sft_sha256": "46cabe68798870e0f0593d134ff414d7e360836b11b94da4522a7dff398de2fd"
+  },
+  "groups": 4880,
+  "largest_group": 15,
+  "question_similarity_threshold": 0.7,
+  "answer_similarity_threshold": 0.85,
+  "grouping_edges": 89,
+  "cross_split_group_overlap": 0,
+  "cross_split_flagged_similarity_edges": 0,
+  "method": "Group by legacy scenario, equal SOP business branch, case families and lexical similarity edges; deterministic grouped stratification.",
+  "limitations": "Lexical grouping is not proof against every semantic overlap; synthetic test is not independent real-world evaluation.",
+  "files": {
+    "train": {
+      "path": "H:\\Files\\电商客服偏好对齐\\my_agent\\data\\processed\\sft_reviewed_v1\\train.jsonl",
+      "sha256": "baa0a845cfa0a9a5b369c6892a2a041eac82fb53026cff22d8959252ddb8f0a9"
+    },
+    "validation": {
+      "path": "H:\\Files\\电商客服偏好对齐\\my_agent\\data\\processed\\sft_reviewed_v1\\validation.jsonl",
+      "sha256": "8413ec799d5d0b994dfb5058a3c6978406f42246be06fdb57c162d1774478ebb"
+    },
+    "test": {
+      "path": "H:\\Files\\电商客服偏好对齐\\my_agent\\data\\processed\\sft_reviewed_v1\\test.jsonl",
+      "sha256": "3850322014fe02f26bdf05d651f5e94244d05acb3e24098501f5cb77494bbace"
+    }
+  }
+}

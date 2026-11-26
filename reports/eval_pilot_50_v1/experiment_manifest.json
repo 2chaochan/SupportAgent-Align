@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-11-10T19:00:21+08:00",
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "base_download_manifest": "H:\\Files\\电商客服偏好对齐\\my_agent\\models\\Qwen2.5-3B-Instruct\\download_manifest.json",
+  "adapter": "H:\\Files\\电商客服偏好对齐\\my_agent\\outputs\\qwen25_3b_sft_v1\\final_adapter",
+  "adapter_sha256": "a06ca47cb3484f58b974acde22d6383eff361df5c7eb15d3605050f521184c76",
+  "settings": {
+    "both_models_4bit_nf4": true,
+    "same_messages": true,
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "batch_size": 4
+  },
+  "output_lengths": {
+    "base": {
+      "mean_output_tokens": 102.08,
+      "length_limited_count": 0
+    },
+    "sft": {
+      "mean_output_tokens": 49.04,
+      "length_limited_count": 0
+    }
+  },
+  "artifacts": {
+    "cases.jsonl": "228590e4bca7f5ee72995ec12b65a536d6760b08334ed5e9aef1153fc46873f2",
+    "base_responses.jsonl": "46d5dd36641d9430b52921378dcce2723ac2ece64aab7d9a680c8c29ccfa785c",
+    "sft_responses.jsonl": "28af1293aa7d02ed3b0cc92b7319a8c5b32a0a0b8c83bdbbf41eeddee733eff5",
+    "scores_final.jsonl": "793c30896ca6d983c3a01454eef4009f19d710ab549d29904d6ced35dd559729",
+    "pairwise_outcomes.jsonl": "705e91332a3410ef941f788a242335aaae65041ed15632dae6d805ba3331fe9d"
+  },
+  "test_inputs_used": false
+}

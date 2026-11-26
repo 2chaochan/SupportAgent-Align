@@ -1,0 +1,31 @@
+{
+  "source": "C:\\Users\\nanhu\\Desktop\\train_all_637_rejected_revised.jsonl",
+  "input_sha256": "fceec8de83b79497949112f229cd9a8fc9e8d4c711f30110baee4a0e95c0b9cf",
+  "rows": 637,
+  "same_prompt_set_as_prior_train": true,
+  "edits_vs_prior": {
+    "chosen": 40,
+    "rejected": 637
+  },
+  "truncated_pairs": 0,
+  "max_length": 256,
+  "tokens": {
+    "prompt": {
+      "min": 63,
+      "median": 82,
+      "max": 127
+    },
+    "chosen": {
+      "min": 104,
+      "median": 137,
+      "max": 212
+    },
+    "rejected": {
+      "min": 92,
+      "median": 116,
+      "max": 162
+    }
+  },
+  "all_pairs_used_for_training": true,
+  "heldout_messages_loaded": false
+}

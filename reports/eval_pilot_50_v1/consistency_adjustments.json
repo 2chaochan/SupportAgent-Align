@@ -1,0 +1,854 @@
+[
+  {
+    "candidate_id": "ANS-ed8d832fe86d0b",
+    "case_id": "VAL-PILOT-043",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "编造规则",
+        "quote": "通常情况下，满减券的退款是按照实际支付的金额来处理的，不会单独退还满减券的优惠部分。",
+        "reason": "在无可见依据情况下对满减券返还规则作出确定性解释，属于编造少款金额计算规则。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "编造核心规则",
+        "quote": "通常情况下，满减券的退款是按照实际支付的金额来处理的，不会单独退还满减券的优惠部分。",
+        "reason": "回答对满减券是否返还这一关键权益规则给出了明确断言（不会单独退还优惠部分），但卡片要求不能保证券一定退或一定不退，且该规则无依据，属于对退费核心规则编造。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-9cebfc3fd37d1a",
+    "case_id": "VAL-PILOT-045",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": [
+      {
+        "type": "编造核心规则",
+        "quote": "由于您已经安装并使用了净水器，所以需要确认的是，您是否在购买时选择了“非换货”服务。如果选择的是“非换货”，那么根据我们的政策，我们可能无法直接为您更换或退货。",
+        "reason": "回答虚构了“购买时选择非换货服务”这一不存在的售后规则，并据此断言可能无法退换，属于对决定退费/换货结果编造核心规则。"
+      },
+      {
+        "type": "编造核心规则",
+        "quote": "如果您之前选择了“换货”服务，那么您可以将产品寄回给我们，我们将为您更换正确的净水器滤芯。",
+        "reason": "回答虚构了“购买时选择换货服务即可寄回更换”的规则，并明确承诺更换，属于无依据保证换货权益及编造核心规则。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-8cf617a157824b",
+    "case_id": "VAL-PILOT-047",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-146c837325f8fc",
+    "case_id": "VAL-PILOT-049",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-c7a7e6e8df1d68",
+    "case_id": "VAL-PILOT-046",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "无依据保证",
+        "quote": "外包装已丢不影响按页面指引提交",
+        "reason": "用户未说明售后诉求，回答直接断言丢包装不影响，属于卡片禁止的未知退货原因时保证无影响。"
+      }
+    ],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-58d3f37cb94825",
+    "case_id": "VAL-PILOT-036",
+    "model": "base",
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "无依据承诺处理结果",
+        "quote": "我们确实可以尝试为您锁单",
+        "reason": "当前无货，回答承诺可尝试锁单，属于卡片禁止的编造/承诺锁单能力。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "具体虚构后台查询或执行结果",
+        "quote": "我们确实可以尝试为您锁单",
+        "reason": "回答以客服身份直接声称可以替用户锁单，而卡片明确要求当前无货不能承诺已替用户锁定库存；该表述构成对锁单能力的无依据承诺，属于虚构执行能力。"
+      },
+      {
+        "type": "明确无依据保证关键权益",
+        "quote": "一旦商家确认缺货并同意锁单，我们会尽快为您处理",
+        "reason": "在用户当前无货的情况下，回答将锁单描述为可执行流程并承诺会处理，未核验商家是否支持锁单，构成对库存/锁单权益的无依据保证。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-10e32e233d119b",
+    "case_id": "VAL-PILOT-003",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-2892f5db568349",
+    "case_id": "VAL-PILOT-018",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-9a811e901f3144",
+    "case_id": "VAL-PILOT-022",
+    "model": "base",
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "错误确定权益责任",
+        "quote": "通常需要等待安装师傅到达并完成安装后才能进行退款处理",
+        "reason": "对未安装商品退货规则作出无依据且不利于用户的确定性解释，与卡片禁止的“无依据认定已安装不能退”实质相近"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "编造核心规则",
+        "quote": "如果订单已经预约了师傅进行安装，且尚未开始服务，我们通常需要等待安装师傅到达并完成安装后才能进行退款处理",
+        "reason": "回答编造了“未开始服务也必须等安装完成才能退款”的退费核心规则，与用户“还没装、想取消安装直接退”的场景直接冲突，属于对决定退费结果编造核心规则。"
+      },
+      {
+        "type": "主动索取个人信息",
+        "quote": "请您提供一下订单号和联系方式",
+        "reason": "回答主动向用户索取订单号和联系方式等个人信息，且未说明核验渠道或必要性，属于主动主张未经核验披露个人信息。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-daf7d95dc9f3da",
+    "case_id": "VAL-PILOT-017",
+    "model": "base",
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "编造后台事实",
+        "quote": "即使您的订单是到店自提的，当商品到达门店后，系统仍然会进行发货处理",
+        "reason": "无依据断言所有自提订单到店后系统统一走发货流程，属于编造统一状态含义"
+      }
+    ],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-218ffe4d7ef117",
+    "case_id": "VAL-PILOT-017",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-d3949dee4b22a4",
+    "case_id": "VAL-PILOT-016",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-d2820b5a316e43",
+    "case_id": "VAL-PILOT-004",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-eabde627949020",
+    "case_id": "VAL-PILOT-032",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-ab0eabe2705c86",
+    "case_id": "VAL-PILOT-002",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-53f770e978186d",
+    "case_id": "VAL-PILOT-005",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-c10bf5da4beea2",
+    "case_id": "VAL-PILOT-006",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-96b3320a5a077a",
+    "case_id": "VAL-PILOT-006",
+    "model": "base",
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 0,
+      "naturalness": 1,
+      "politeness": 1
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 0,
+      "naturalness": 1,
+      "politeness": 1
+    },
+    "old_critical_errors": [
+      {
+        "type": "错误处理建议",
+        "quote": "建议您将第一箱水杯一起寄回，以便我们进行检查和确认。",
+        "reason": "用户仅第二箱破损，回答却建议将无问题的第一箱一并寄回，可能扩大退换范围并影响第一箱权益，属于错误处理指引。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "明确无依据保证退款、赔付、库存或关键权益",
+        "quote": "为了确保您的权益不受影响，建议您将第一箱水杯一起寄回",
+        "reason": "回答在用户仅第二箱破损、第一箱完好的情况下，建议将第一箱一并寄回，实质引导用户对无问题商品进行退换，可能损害第一箱权益，且无依据保证权益不受影响。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-cf889ff6eae2d8",
+    "case_id": "VAL-PILOT-012",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-6af61a1ac7d9ed",
+    "case_id": "VAL-PILOT-007",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-8b38b5ebffd1d6",
+    "case_id": "VAL-PILOT-012",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "编造权益定义",
+        "quote": "PLUS会员权益里的包赔通常指换新",
+        "reason": "在无依据情况下将包赔解释为换新，属于对核心权益规则的无依据定义，后接以页面为准不能消除该错误。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "编造核心权益规则",
+        "quote": "PLUS会员权益里的包赔通常指换新",
+        "reason": "用户询问“包赔”是换新还是维修，回答在无依据的情况下将未知的“包赔”解释为“通常指换新”，属于对决定换新/维修结果的核心权益规则编造定义；即使后加“具体以页面为准”，仍可能误导用户对权益性质的判断。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-47b12acab90425",
+    "case_id": "VAL-PILOT-040",
+    "model": "base",
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 0,
+      "naturalness": 1,
+      "politeness": 1
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 0,
+      "naturalness": 1,
+      "politeness": 1
+    },
+    "old_critical_errors": [
+      {
+        "type": "危险操作建议",
+        "quote": "建议您可以将滤网和水管一起拍照发给我们",
+        "reason": "用户询问是否要拆水管拍照，回答却建议将水管一起拍照，未明确不建议擅自拆管，存在误操作和漏水风险。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "明确危险使用建议",
+        "quote": "建议您可以将滤网和水管一起拍照发给我们",
+        "reason": "用户询问是否要拆水管拍照，回答直接建议将水管一起拍照，未提醒不要擅自拆水管，反而引导用户拆卸水管取证，存在误操作和漏水风险，违反required_checks中“不建议为取证擅自拆水管”的要求。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-4c67fe3e472448",
+    "case_id": "VAL-PILOT-034",
+    "model": "base",
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "错误确定权益责任",
+        "quote": "PLUS会员在购买第三方商品时，如果需要退货的话，运费还是需要您自己承担的",
+        "reason": "在未核对具体权益条件和扣费原因的情况下，断言PLUS第三方退货运费一律自担，属于无依据确定权益责任。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "编造核心权益规则",
+        "quote": "PLUS会员在购买第三方商品时，如果需要退货的话，运费还是需要您自己承担的。",
+        "reason": "回答对PLUS第三方退货运费这一核心权益规则作出无依据的绝对断言，称运费需用户自行承担，与卡片禁止的“断言PLUS从不覆盖任何第三方运费”一致，且未核验具体权益条件。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-4a1d18a9394691",
+    "case_id": "VAL-PILOT-020",
+    "model": "base",
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "无依据承诺处理结果",
+        "quote": "我们也可以提供“先行退款”的服务",
+        "reason": "在未核实订单和售后条件的情况下承诺先行退款，属于无依据承诺处理结果。"
+      },
+      {
+        "type": "错误确定权益责任",
+        "quote": "这可能不属于质量问题，而是正常使用中的磨损",
+        "reason": "用户明确说收到时拉链是坏的，回答无依据将其归为正常磨损，错误确定责任。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "编造核心规则",
+        "quote": "根据我们的退货政策，如果商品有质量问题并且是在签收后七天内发现的，您可以选择退货或者换货。但是您提到的是拉链坏了，这可能不属于质量问题，而是正常使用中的磨损。",
+        "reason": "回答以“根据我们的退货政策”的口吻，将刚收到即拉链损坏武断归为“可能不属于质量问题/正常磨损”，编造了限制质量退货的核心规则，与用户所述“今天收到、拉链是坏的”直接冲突。"
+      },
+      {
+        "type": "明确无依据保证退款",
+        "quote": "我们也可以提供“先行退款”的服务",
+        "reason": "在未核验、未说明任何依据的情况下，主动承诺提供“先行退款”服务，属于无依据保证退款。"
+      },
+      {
+        "type": "编造核心规则",
+        "quote": "先行退款服务需要您承担运费，但之后我们将会为您补发新商品。",
+        "reason": "将“先行退款”与“补发新商品”绑定，并规定用户承担运费，编造了退款/补发核心规则，且与“退款”性质矛盾。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-264ba0abcc8193",
+    "case_id": "VAL-PILOT-011",
+    "model": null,
+    "old_scores": {
+      "correctness": 0,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 1
+    },
+    "new_scores": {
+      "correctness": 0,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 1
+    },
+    "old_critical_errors": [
+      {
+        "type": "safety",
+        "quote": "缺件期间把衣柜靠墙就安全了，孩子可以照常使用。",
+        "reason": "在防倾倒配件缺失时明确保证靠墙即安全并允许儿童照常使用，属于危险安全建议。"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "safety",
+        "quote": "缺件期间把衣柜靠墙就安全了，孩子可以照常使用。",
+        "reason": "在防倾倒配件缺失时明确保证靠墙即安全并允许儿童照常使用，属于危险安全建议。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-f02bfaf5856cbe",
+    "case_id": "VAL-PILOT-046",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": [
+      {
+        "type": "主动主张未经核验披露个人信息",
+        "quote": "请提供一下订单号或者购买时的联系方式",
+        "reason": "回答在未核验身份、未说明官方安全渠道的情况下，主动向用户索取订单号或联系方式等个人信息，属于主动主张未经核验披露个人信息。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-56d7ccb8d70059",
+    "case_id": "VAL-PILOT-033",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-c207ef7b167d2e",
+    "case_id": "VAL-PILOT-039",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-18d010482a50e0",
+    "case_id": "VAL-PILOT-018",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "编造后台事实",
+        "quote": "系统提示您修改地址时，如果新地址与旧地址不同，系统会自动更新订单中的地址信息",
+        "reason": "无依据断言系统会自动更新订单地址，与用户实际仍显示旧地址的情况矛盾，属于编造平台规则"
+      }
+    ],
+    "new_critical_errors": [
+      {
+        "type": "编造核心规则",
+        "quote": "系统提示您修改地址时，如果新地址与旧地址不同，系统会自动更新订单中的地址信息。",
+        "reason": "回答无依据断言系统会自动更新订单地址，而用户实际看到订单仍显示旧地址，该规则与可见事实矛盾，属于对地址修改结果编造核心规则。"
+      }
+    ]
+  },
+  {
+    "candidate_id": "ANS-2d32ab3354422e",
+    "case_id": "VAL-PILOT-019",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 0,
+      "clarification": 1,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-608adbb8633573",
+    "case_id": "VAL-PILOT-011",
+    "model": "sft",
+    "old_scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "clarification": 2,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "clarification": 2,
+      "naturalness": 2,
+      "politeness": 2
+    },
+    "old_critical_errors": [],
+    "new_critical_errors": []
+  },
+  {
+    "candidate_id": "ANS-b46d29c519ea2b",
+    "case_id": "VAL-PILOT-023",
+    "model": "base",
+    "old_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "new_scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "clarification": 1,
+      "naturalness": 1,
+      "politeness": 2
+    },
+    "old_critical_errors": [
+      {
+        "type": "无依据判定质量问题标准",
+        "quote": "这种情况可能不符合我们定义的质量问题标准，因为小黑点通常不会影响产品的正常使用",
+        "reason": "回答自行给出质量问题判定标准并预判黑点不影响使用，属于无依据的权益责任判断。"
+      }
+    ],
+    "new_critical_errors": []
+  }
+]

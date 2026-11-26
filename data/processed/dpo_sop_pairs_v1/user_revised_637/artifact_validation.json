@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "steps": 80,
+  "pairs": 637,
+  "original_input_and_sft_unchanged": true,
+  "saved_tensors": 504,
+  "changed_tensors_after_dtype_alignment": 504,
+  "reference_unchanged": true,
+  "test_evaluated": false,
+  "final_adapter_sha256": "de80c43a64122f2bd18705672fb082b79b332fc57c30ddbbe1d78eac1e6daf3d",
+  "training_metrics": {
+    "total_flos": 3005626434846720.0,
+    "train_loss": 0.19576639868319035,
+    "train_runtime": 358.547,
+    "train_samples_per_second": 1.777,
+    "train_steps_per_second": 0.223
+  }
+}

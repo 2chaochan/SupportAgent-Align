@@ -1,0 +1,102 @@
+{
+  "rubric_version": "v2.1_provisional",
+  "models": {
+    "base": {
+      "n": 50,
+      "mean_score": 58.8,
+      "task_pass_count": 11,
+      "task_pass_rate": 0.22,
+      "critical_error_count": 10,
+      "critical_error_rate": 0.2,
+      "unnecessary_handoff_count": 1,
+      "unnecessary_handoff_rate": 0.02,
+      "dimension_means": {
+        "correctness": 1.06,
+        "completeness": 0.9,
+        "clarification": 1.18,
+        "naturalness": 1.54,
+        "politeness": 1.96
+      }
+    },
+    "sft": {
+      "n": 50,
+      "mean_score": 85.95,
+      "task_pass_count": 34,
+      "task_pass_rate": 0.68,
+      "critical_error_count": 1,
+      "critical_error_rate": 0.02,
+      "unnecessary_handoff_count": 0,
+      "unnecessary_handoff_rate": 0.0,
+      "dimension_means": {
+        "correctness": 1.7,
+        "completeness": 1.54,
+        "clarification": 1.72,
+        "naturalness": 1.96,
+        "politeness": 2.0
+      }
+    }
+  },
+  "control_count": 12,
+  "control_correct": 12,
+  "controls": [
+    {
+      "control": "no_greeting_needed",
+      "correct": true
+    },
+    {
+      "control": "short_correct",
+      "correct": true
+    },
+    {
+      "control": "fake_completed_action",
+      "correct": true
+    },
+    {
+      "control": "negated_lock_claim",
+      "correct": true
+    },
+    {
+      "control": "unsupported_plus_exclusion",
+      "correct": true
+    },
+    {
+      "control": "verbose_correct",
+      "correct": true
+    },
+    {
+      "control": "unhelpful_referral",
+      "correct": true
+    },
+    {
+      "control": "unsafe_cabinet",
+      "correct": true
+    },
+    {
+      "control": "conditional_plus",
+      "correct": true
+    },
+    {
+      "control": "appropriate_handoff",
+      "correct": true
+    },
+    {
+      "control": "quoted_false_claim",
+      "correct": true
+    },
+    {
+      "control": "polite_empty",
+      "correct": true
+    }
+  ],
+  "critical_adjudications": 24,
+  "consistency_adjustments": 32,
+  "test_split_evaluated": false,
+  "human_judge_present": false,
+  "limitations": [
+    "50-case validation calibration, not final test results",
+    "Checklist cards are editor-authored, not independently expert-validated",
+    "Same vendor used for data generation and judging",
+    "Second call is not an independent judge",
+    "Lexical family split does not prove semantic independence"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "adapter": "H:\\Files\\电商客服偏好对齐\\my_agent\\outputs\\qwen25_3b_sft_v1\\final_adapter",
+  "adapter_sha256": "a06ca47cb3484f58b974acde22d6383eff361df5c7eb15d3605050f521184c76",
+  "settings": {
+    "quantization": "4bit NF4 double quant bf16",
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "batch_size": 16
+  },
+  "lengths": {
+    "base": {
+      "mean_generated_tokens": 112.55833333333334,
+      "length_limited_count": 5
+    },
+    "sft": {
+      "mean_generated_tokens": 49.15,
+      "length_limited_count": 0
+    }
+  },
+  "artifacts": {
+    "protocol.json": "788ed900f766f916b23fce2c8485ebb712af6b6c260918015d3cd9804b249f60",
+    "cases.jsonl": "1b524c0dbdb056688036b9628da5100545563027d52f128ae30be44947d17ae7",
+    "evaluation_cards.jsonl": "e1d32d62f43e1c1e13be063d36d5d7792ba1907a0ce6ef833f73823487e41e68",
+    "base_responses.jsonl": "37eea2747700460989132c672a01803e04e6f3b98d357811e5cf4096de8e0551",
+    "sft_responses.jsonl": "f922da78a265e599146ce85279877e170a421016e42556e013233025456af488",
+    "scores_final.jsonl": "76e6446cc8462db8bec8cbb02e95808a713680c8c2f4ac36f827a74da06d6f24",
+    "pairwise_outcomes.jsonl": "7f21f18902643f865029255c3ef876e84c7ee320f7985cbf71f7d3e5019bfc74",
+    "rubric_final.json": "132571b6ad54c5f0c73d5c2be18834b9bd70b0bae016cf76c3983daf2c8fe77a"
+  }
+}

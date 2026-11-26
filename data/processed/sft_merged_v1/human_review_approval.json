@@ -1,0 +1,9 @@
+{
+  "status": "human_approved",
+  "human_review_completed": true,
+  "reviewer": "user",
+  "basis": "User explicitly confirmed that review is complete and the dataset has no issues.",
+  "approved_at": "2026-11-10T17:14:24+08:00",
+  "approved_records": 6000,
+  "approved_sft_sha256": "46cabe68798870e0f0593d134ff414d7e360836b11b94da4522a7dff398de2fd"
+}

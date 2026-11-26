@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "steps": 80,
+  "epoch": 1.0,
+  "reference_unchanged": true,
+  "policy_changed": true,
+  "final_adapter_sha256": "de80c43a64122f2bd18705672fb082b79b332fc57c30ddbbe1d78eac1e6daf3d"
+}

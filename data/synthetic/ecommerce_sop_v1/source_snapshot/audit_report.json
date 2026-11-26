@@ -1,0 +1,26 @@
+{
+  "verification_date": "2026-11-10",
+  "entries": 30,
+  "sources": 30,
+  "cases": 60,
+  "source_version_status_counts": {
+    "页面未明确标出版本/生效日期": 16,
+    "页面注明发布日期；未核实后续修订": 10,
+    "明确标明生效版本": 4
+  },
+  "sop_count_by_module": {
+    "订单管理": 5,
+    "物流配送": 5,
+    "退货退款": 6,
+    "商品咨询": 4,
+    "售后投诉": 5,
+    "人工升级与安全": 5
+  },
+  "platform_sop_counts": {
+    "京东": 25,
+    "淘宝网": 5
+  },
+  "integrity_errors": [],
+  "external_policy_currency_caveat": "已核实引用网页的内容与来源；无明确版本的帮助页面无法据此证明2026年仍为最新规则。上线必须重新核验。",
+  "reproduction_note": "模拟测试案例并非来自京东或淘宝真实订单。"
+}

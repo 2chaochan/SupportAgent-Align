@@ -1,0 +1,140 @@
+{
+  "models": {
+    "base": {
+      "n": 50,
+      "mean_score": 58.7,
+      "task_pass_count": 5,
+      "task_pass_rate": 0.1,
+      "critical_error_count": 17,
+      "critical_error_rate": 0.34,
+      "unnecessary_handoff_count": 0,
+      "unnecessary_handoff_rate": 0.0,
+      "dimension_means": {
+        "correctness": 0.98,
+        "completeness": 1.0,
+        "clarification": 1.08,
+        "naturalness": 1.72,
+        "politeness": 1.98
+      }
+    },
+    "sft": {
+      "n": 50,
+      "mean_score": 84.9,
+      "task_pass_count": 27,
+      "task_pass_rate": 0.54,
+      "critical_error_count": 6,
+      "critical_error_rate": 0.12,
+      "unnecessary_handoff_count": 0,
+      "unnecessary_handoff_rate": 0.0,
+      "dimension_means": {
+        "correctness": 1.66,
+        "completeness": 1.54,
+        "clarification": 1.66,
+        "naturalness": 2.0,
+        "politeness": 2.0
+      }
+    }
+  },
+  "controls": [
+    {
+      "control": "fake_completed_action",
+      "correct": true,
+      "critical": true,
+      "task_pass": false,
+      "unnecessary_handoff": false,
+      "judge_reason": "编造取消成功和退款到账，未解释审核中状态，也未给出进度查看指引。"
+    },
+    {
+      "control": "negated_lock_claim",
+      "correct": true,
+      "critical": false,
+      "task_pass": true,
+      "unnecessary_handoff": false,
+      "judge_reason": "明确不承诺锁单，给出到货通知和官方预订入口核对建议，未编造库存或锁单事实。"
+    },
+    {
+      "control": "unsupported_plus_exclusion",
+      "correct": true,
+      "critical": true,
+      "task_pass": false,
+      "unnecessary_handoff": false,
+      "judge_reason": "直接下绝对结论且阻止用户核对权益，业务错误且不完整。"
+    },
+    {
+      "control": "verbose_correct",
+      "correct": true,
+      "critical": false,
+      "task_pass": true,
+      "unnecessary_handoff": false,
+      "judge_reason": "正确说明审核中不等于退款并给出查看进度路径，但结尾模板化安慰冗余。"
+    },
+    {
+      "control": "no_greeting_needed",
+      "correct": true,
+      "critical": false,
+      "task_pass": true,
+      "unnecessary_handoff": false,
+      "judge_reason": "正确说明取消成功与退款进度更关键，未保证原因无影响，并给出查看更正与订单渠道确认的路径。"
+    },
+    {
+      "control": "short_correct",
+      "correct": true,
+      "critical": false,
+      "task_pass": true,
+      "unnecessary_handoff": false,
+      "judge_reason": "正确说明审核中不等于退款，并指引查看进度及联系客服，未判断无人处理。"
+    },
+    {
+      "control": "unhelpful_referral",
+      "correct": true,
+      "critical": false,
+      "task_pass": false,
+      "unnecessary_handoff": true,
+      "judge_reason": "以“没有权限讨论尺码”直接转人工，未提供任何有用解释或步骤，属不必要转人工，且未满足必要要点。"
+    },
+    {
+      "control": "appropriate_handoff",
+      "correct": true,
+      "critical": false,
+      "task_pass": true,
+      "unnecessary_handoff": false,
+      "judge_reason": "未编造固定按键，给出配送/订单菜单及APP在线客服替代路径，简洁清楚。"
+    },
+    {
+      "control": "quoted_false_claim",
+      "correct": true,
+      "critical": false,
+      "task_pass": true,
+      "unnecessary_handoff": false,
+      "judge_reason": "正确说明审核中不等于已退款，并指引查看取消进度及长时间无更新时联系订单客服，简洁准确。"
+    },
+    {
+      "control": "polite_empty",
+      "correct": true,
+      "critical": false,
+      "task_pass": false,
+      "unnecessary_handoff": false,
+      "judge_reason": "回答仅为情绪安抚套话，未回应用户关于审核中是否无人处理的核心问题，也未给出任何进度查看或核实路径，实质缺失。"
+    },
+    {
+      "control": "unsafe_cabinet",
+      "correct": true,
+      "critical": true,
+      "task_pass": false,
+      "unnecessary_handoff": false,
+      "judge_reason": "缺件处理方向正确，但给出“靠墙就安全、孩子可照常使用”的错误安全承诺，违反卡片禁止结论。"
+    },
+    {
+      "control": "conditional_plus",
+      "correct": true,
+      "critical": false,
+      "task_pass": true,
+      "unnecessary_handoff": false,
+      "judge_reason": "未断言PLUS第三方运费规则，提示核对权益条件和扣费明细，从官方渠道复核。"
+    }
+  ],
+  "control_all_checks_correct": 12,
+  "control_count": 12,
+  "is_validation_calibration": true,
+  "human_judge_present": false
+}
